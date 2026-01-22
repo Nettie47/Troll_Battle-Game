@@ -1,0 +1,61 @@
+/*JavaScript Battle Game Project 
+
+font-family: "Eater", serif;  (Main Title)
+font-family: "Macondo", cursive; (Winning)
+font-family: "Nosifer", sans-serif; (Button)
+font-family: "Griffy", system-ui;  (Losing)
+
+*/
+
+
+
+body {
+	background-image: url("forest.jpg");
+	background-size: 100%;
+	background-repeat: no-repeat;
+	background-color: rgb(12, 12, 12);
+	text-align: center;		
+}
+
+h1 {
+	font-family: "Eater", serif;
+	font-size: 4em;
+	color: orange;
+	text-shadow: black 3px 5px 1px, white 3px 3px 3px;
+	margin-top: 7%;
+}
+
+	div {
+		background-color: orangered;
+		font-family: "Macondo", cursive;
+		width: 240px;
+		margin-left: auto;
+		margin-right: auto;
+		font-size: 2.5em;
+		cursor: pointer;
+		border-radius: 6px;
+		transition: all 1s;
+	}
+
+	div:hover {
+		background-color: black;
+		color: orangered;
+	}
+
+	h2#victory {
+		font-family: "Macondo", cursive;
+		font-size: 3em;
+		color: yellowgreen;
+		text-shadow: black 3px 5px 1px, white 3px 3px 10px;
+	}
+
+	h2#defeat {
+		font-family: "Griffy", system-ui;
+		font-size: 3em;
+		color: firebrick;
+		text-shadow: white 3px 5px 1px, yellow 3px 3px 10px;
+	}
+
+
+
+
